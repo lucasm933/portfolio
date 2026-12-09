@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Lucas Marques</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Lucas Marques</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Me contacter</h2>
+      <form id="contact" action="#" method="get">
+        <label for="nom">Votre nom</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="email">Votre email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="sujet">Sujet</label>
+        <select id="sujet" name="sujet">
+          <option value="">Choisir…</option>
+          <option value="stage">Proposition de stage</option>
+          <option value="projet">Projet</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <div>
+          <input type="radio" id="mail" name="canal" value="mail">
+          <label for="mail">Par email</label>
+          <input type="radio" id="tel" name="canal" value="tel">
+          <label for="tel">Par téléphone</label>
+        </div>
+
+        <div>
+          <input type="checkbox" id="ok" name="ok">
+          <label for="ok">J'accepte d'être recontacté</label>
+        </div>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Lucas Marques</p>
+  </footer>
+</body>
+</html>

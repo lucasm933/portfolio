@@ -1,0 +1,173 @@
+/* Remise à zéro */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Charte */
+:root {
+  --bleu: #1B7EBE;
+  --bleu-fonce: #135B8B;
+  --encre: #16233A;
+  --fond: #F4F8FC;
+  --bordure: #D5E3F0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--encre);
+  background-color: var(--fond);
+}
+
+h1, h2 {
+  color: var(--bleu);
+}
+
+h2 {
+  margin-bottom: 16px;
+}
+
+/* En-tête */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--encre);
+  padding: 20px;
+}
+
+header h1 {
+  color: #FFFFFF;
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Contenu centré */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+section ul {
+  padding-left: 24px;
+}
+
+/* Accueil */
+.presentation {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.presentation img {
+  width: 160px;
+}
+
+.presentation p {
+  flex: 1;
+}
+
+/* Projets */
+.projets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.projet {
+  flex: 1 1 280px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid var(--bordure);
+  border-radius: 10px;
+  padding: 20px;
+  background-color: #FFFFFF;
+}
+
+.projet h3 {
+  margin-top: 0;
+}
+
+.projet a {
+  margin-top: auto;
+  color: var(--bleu);
+}
+
+/* Tableau */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid var(--bordure);
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: var(--bleu);
+  color: #FFFFFF;
+}
+
+/* Formulaire */
+#contact {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: #FFFFFF;
+  padding: 24px;
+  border-radius: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  padding: 8px;
+  border: 2px solid var(--bordure);
+  border-radius: 6px;
+  font-size: 18px;
+}
+
+button {
+  background-color: var(--bleu);
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 18px;
+  align-self: flex-end;
+}
+
+button:hover {
+  background-color: var(--bleu-fonce);
+}
+
+/* Pied de page */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 2px solid var(--bordure);
+}
